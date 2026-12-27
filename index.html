@@ -815,6 +815,9 @@ body.booting #homeMain > .panel:nth-child(5){animation-delay:2.20s}
       <div class="panel-body">
         <div class="notice-cards" id="updateList">
           <!-- 新增更新公告请加在本区块最上面，最新的排最前 -->
+          <a class="notice-card" href="#/home?id=upd3">
+            <div class="nc-title">2026 年 12 月 27 日更新<span class="tag tag-purple">资料更新</span></div>
+          </a>
           <a class="notice-card" href="#/home?id=upd2">
             <div class="nc-title">2026 年 12 月 24 日更新<span class="tag tag-gold">版本更新</span><span class="tag tag-blue">功能更新</span><span class="tag tag-green">体验优化</span></div>
           </a>
@@ -852,6 +855,23 @@ body.booting #homeMain > .panel:nth-child(5){animation-delay:2.20s}
     </div>
 
     <!-- 更新公告详情 -->
+    <div class="notice-detail" data-notice="upd3" data-title="2026 年 12 月 27 日更新" style="display:none">
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">2026 年 12 月 27 日更新</div>
+          <a class="back-link" href="#/home">← 返回首页</a>
+        </div>
+        <div class="panel-body">
+          <div class="notice-doc-meta">发布日期：2026 年 12 月 27 日 · 资料更新</div>
+          <div class="rule">
+            <ul class="tagged">
+              <li><span class="tag tag-purple">资料更新</span>资料共享新增 4 份学习资料（Word 版）：《Python典型题整理（题目）》《Python典型题整理（答案）》《大学英语综合教程1 U1~U5单词大全》《大学英语综合教程1 U1~U5 Language Sense Enhancement大全》。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="notice-detail" data-notice="upd2" data-title="2026 年 12 月 24 日更新" style="display:none">
       <div class="panel">
         <div class="panel-head">
@@ -1627,7 +1647,7 @@ body.booting #homeMain > .panel:nth-child(5){animation-delay:2.20s}
         <div class="info-grid">
           <div class="info-item"><div class="k">版本号</div><div class="v">1.2</div></div>
           <div class="info-item"><div class="k">上线日期</div><div class="v">2026 年 12 月 23 日</div></div>
-          <div class="info-item"><div class="k">最近更新</div><div class="v">2026 年 12 月 24 日</div></div>
+          <div class="info-item"><div class="k">最近更新</div><div class="v">2026 年 12 月 27 日</div></div>
           <div class="info-item"><div class="k">维护人</div><div class="v">宿舍舍长</div></div>
         </div>
       </div>
@@ -2322,6 +2342,34 @@ var TITLES = {
    { name: 名称, type: 分类, format: 格式, file: 文件路径, date: 上传日期 }
 ================================================ */
 var FILE_LIST = [
+  {
+    name: 'Python典型题整理（题目）',
+    type: 'Python',
+    format: 'DOCX',
+    file: './files/python-classic-question-collection-question.docx',
+    date: '2026 年 12 月 27 日'
+  },
+  {
+    name: 'Python典型题整理（答案）',
+    type: 'Python',
+    format: 'DOCX',
+    file: './files/python-classic-question-collection-answer.docx',
+    date: '2026 年 12 月 27 日'
+  },
+  {
+    name: '大学英语综合教程1 U1~U5单词大全',
+    type: '大学英语',
+    format: 'DOCX',
+    file: './files/U1-U5-English-words-collection.docx',
+    date: '2026 年 12 月 27 日'
+  },
+  {
+    name: '大学英语综合教程1 U1~U5 Language Sense Enhancement大全',
+    type: '大学英语',
+    format: 'DOCX',
+    file: './files/U1-U5-English-language-sense-enhancement-collection.docx',
+    date: '2026 年 12 月 27 日'
+  },
   {
     name: '200家大厂免费线上训练营清单',
     type: '学习资源',
